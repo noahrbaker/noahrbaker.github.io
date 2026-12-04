@@ -1,0 +1,120 @@
+/*
+ * Colors follow the UCSF brand palette (identity.ucsf.edu/brand-guide/color): Navy A1 as the base,
+ * the UCSF neutrals for surfaces and lines, CTA Blue A3 for buttons and links, and primary hues
+ * for the diagram roles. Dark mode uses the light tints of the same hues on a navy ground.
+ * Tokens marked "tint" are mixes of a brand color, not separate brand colors.
+ */
+/*
+ * Colors follow the UCSF brand palette (identity.ucsf.edu/brand-guide/color).
+ * Light mode is centered on UCSF Navy A1: text, primary buttons, pressed controls and the
+ * scenario picker. Links use CTA Blue A3, as the guide specifies. Diagram roles use the
+ * main (level 3) primary hues, chosen to be far apart from each other: purple, blue,
+ * magenta, green and red, with navy for adjustment boxes. Where a level-3 hue is too light
+ * for small text, text uses the darker level-2 shade of the same hue (--*-text tokens).
+ * Dark mode uses the guide's light tints of the same hues on a navy ground.
+ */
+:root {
+  --bg: #f2f3f4;            /* I6 */
+  --surface: #ffffff;
+  --surface-2: #e1e3e5;     /* J5 */
+  --ink: #052049;           /* A1 UCSF Navy */
+  --ink-2: #3b4d69;         /* tint of I3 Blue Gray, for 15px text contrast */
+  --ink-3: #506380;         /* I3 Blue Gray */
+  --line: #d1d3d3;          /* K3 Gray */
+  --accent: #052049;        /* A1 UCSF Navy */
+  --accent-ink: #ffffff;
+  --accent-soft: #e2f4fc;   /* B6 */
+  --link: #006be9;          /* A3 CTA Blue */
+  --exposure: #6c62d0;      /* F3 Purple */
+  --outcome: #178ccb;       /* B3 Blue */
+  --adjusted: #052049;      /* A1 Navy */
+  --selected-on: #c42882;   /* H3 Magenta */
+  --causal: #32a03e;        /* D3 Green */
+  --causal-text: #007242;   /* D2 */
+  --biasing: #e61048;       /* N3 Red (alert color) */
+  --biasing-text: #e61048;
+  --blocked: #b4b9bf;       /* J3 Cool Gray */
+  --truth: #052049;
+  --cond-truth: #a238ba;    /* G3 Violet */
+  --danger: #e61048;
+  --warn-bg: color-mix(in srgb, #e61048 7%, #ffffff);
+  --ok-bg: color-mix(in srgb, #32a03e 9%, #ffffff);
+  --shadow: 0 1px 2px rgb(5 32 73 / 6%), 0 2px 8px rgb(5 32 73 / 5%);
+  --radius: 10px;
+  --sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: var(--sans);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #03142d; --surface: #052049; --surface-2: #0c2b5a; --ink: #f2f3f4; --ink-2: #d1d3d3; --ink-3: #b4b9bf;
+    --line: #22406e; --accent: #b8e6fa; --accent-ink: #052049; --accent-soft: #0f388a; --link: #b8e6fa;
+    --exposure: #8a8ce3; --outcome: #60d0da; --adjusted: #b8e6fa; --selected-on: #e266ae;
+    --causal: #84c234; --causal-text: #84c234; --biasing: #ff6b8b; --biasing-text: #ff6b8b;
+    --blocked: #506380; --truth: #f2f3f4; --cond-truth: #c45ed8; --danger: #ff6b8b;
+    --warn-bg: color-mix(in srgb, #e61048 22%, #052049); --ok-bg: color-mix(in srgb, #32a03e 22%, #052049);
+    --shadow: 0 1px 2px rgb(0 0 0 / 40%);
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --bg: #03142d; --surface: #052049; --surface-2: #0c2b5a; --ink: #f2f3f4; --ink-2: #d1d3d3; --ink-3: #b4b9bf;
+  --line: #22406e; --accent: #b8e6fa; --accent-ink: #052049; --accent-soft: #0f388a; --link: #b8e6fa;
+  --exposure: #8a8ce3; --outcome: #60d0da; --adjusted: #b8e6fa; --selected-on: #e266ae;
+  --causal: #84c234; --causal-text: #84c234; --biasing: #ff6b8b; --biasing-text: #ff6b8b;
+  --blocked: #506380; --truth: #f2f3f4; --cond-truth: #c45ed8; --danger: #ff6b8b;
+  --warn-bg: color-mix(in srgb, #e61048 22%, #052049); --ok-bg: color-mix(in srgb, #32a03e 22%, #052049);
+  --shadow: 0 1px 2px rgb(0 0 0 / 40%);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--ink); font: 16px/1.55 var(--sans); font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 700; letter-spacing: -0.01em; line-height: 1.2; margin: 0; }
+a { color: var(--link); }
+button, input, select { font: inherit; color: inherit; }
+code, .mono { font-family: var(--mono); }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; white-space: nowrap; text-decoration: none;
+}
+.btn:hover { border-color: var(--ink-3); }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 500; }
+.btn.small { padding: 3px 8px; font-size: 15px; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); }
+.seg button { border: 0; background: none; padding: 5px 11px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed='true'] { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+.card-h { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 14px 0; }
+.card-h h2 { font-size: 19px; }
+.card-b { padding: 10px 14px 14px; }
+.eyebrow { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
+.muted { color: var(--ink-3); }
+.small { font-size: 15px; }
+
+/* citations */
+.cite { position: relative; color: var(--link); text-decoration: none; border-bottom: 1px dotted currentColor; cursor: help; }
+.cite .pop {
+  display: none; position: absolute; z-index: 30; left: 0; top: 1.6em; width: min(340px, 80vw);
+  background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 8px;
+  box-shadow: 0 6px 24px rgb(0 0 0 / 15%); padding: 10px 12px; font-size: 15px; line-height: 1.45; font-weight: 400;
+}
+.cite:hover .pop, .cite:focus .pop { display: block; }
+
+.modal-back { position: fixed; inset: 0; background: rgb(0 0 0 / 40%); display: grid; place-items: center; z-index: 50; padding: 16px; }
+.modal { max-width: 760px; width: 100%; max-height: 85vh; overflow: auto; }
+.reflist { padding-left: 1.2em; margin: 0; }
+.reflist li { margin: 0 0 8px; }
+
+/* glossary help link */
+.term-help {
+  display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; flex: none;
+  border: 1px solid var(--ink-3); color: var(--ink-2); font-size: 12px; font-weight: 700; line-height: 1; text-decoration: none;
+}
+.term-help:hover, .term-help:focus-visible { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }

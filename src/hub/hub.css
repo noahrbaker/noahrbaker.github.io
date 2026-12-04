@@ -1,0 +1,79 @@
+/* Dark mode matches DAGgl: lighter navy panel (--surface) on the darker navy page (--bg). */
+/* Personal homepage: a fixed navy panel with identity and navigation; content scrolls on the right. */
+/* No rubber-band overscroll: it would pull the panel away and show bare page behind it. */
+html, body { overscroll-behavior: none; }
+html { scroll-behavior: smooth; background: var(--surface); }
+body { background: var(--surface); }
+/* The panel column is as wide as its text plus equal padding on both sides. */
+.home { --panel-bg: #052049; --panel-line: #22406e; --panel-shadow: 0 0 24px rgb(5 32 73 / 28%), 2px 0 6px rgb(5 32 73 / 18%); display: grid; grid-template-columns: auto minmax(0, 1fr); min-height: 100vh; }
+:root[data-theme='dark'], :root[data-theme='dark'] body { background: var(--bg); }
+:root[data-theme='dark'] .home { --panel-bg: var(--surface); --panel-shadow: 0 0 24px rgb(0 0 0 / 45%), 2px 0 6px rgb(0 0 0 / 30%); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']), :root:not([data-theme='light']) body { background: var(--bg); }
+  :root:not([data-theme='light']) .home { --panel-bg: var(--surface); --panel-shadow: 0 0 24px rgb(0 0 0 / 45%), 2px 0 6px rgb(0 0 0 / 30%); } }
+
+/* Panel. Its colors stay light-on-navy in both themes. */
+.panel {
+  position: sticky; top: 0; height: 100vh; overflow-y: auto;
+  background: var(--panel-bg); color: #fff; box-shadow: var(--panel-shadow); z-index: 1;
+  padding: 120px 56px 48px; display: flex; flex-direction: column;
+}
+.panel h1 { font-size: 36px; letter-spacing: -0.02em; white-space: nowrap; }
+.role { color: #d1d3d3; font-size: 17px; line-height: 1.55; margin: 14px 0 40px; }
+.panel a { color: #b8e6fa; text-decoration: none; text-underline-offset: 4px; }
+.panel a:hover { text-decoration: underline; }
+.panel-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.panel-foot { margin-top: auto; padding-top: 24px; border-top: 1px solid var(--panel-line); }
+.panel-nav { display: flex; flex-direction: column; gap: 8px; margin-bottom: 24px; }
+.panel-nav a { color: #fff; }
+.panel .seg { background: transparent; border-color: var(--panel-line); }
+.panel .seg button { color: #fff; }
+.panel .seg button + button { border-left-color: var(--panel-line); }
+.panel .seg button[aria-pressed='true'] { background: #b8e6fa; color: #052049; }
+
+/* Content */
+.content { padding: 120px 72px 120px 112px; }
+.bio { font-size: 20px; line-height: 1.7; margin: 0 0 96px; max-width: 760px; }
+.sec { margin-bottom: 88px; max-width: 820px; scroll-margin-top: 40px; }
+.sec h2 { font-size: 26px; padding-bottom: 14px; border-bottom: 1px solid var(--line); margin: 0 0 32px; }
+.note { margin: 0 0 24px; line-height: 1.65; }
+.muted-2 { color: var(--ink-2); }
+
+/* Software rows */
+.feat { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 40px; align-items: center; }
+.feat + .feat { margin-top: 48px; }
+.fig { aspect-ratio: 2 / 1; display: flex; align-items: center; justify-content: center; padding: 14px; background: #fff; border: 1px solid var(--line); }
+.fig img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; }
+.fig:hover { border-color: var(--ink-3); }
+.feat h3 { font-size: 22px; margin: 0 0 10px; }
+.feat p { margin: 0 0 12px; line-height: 1.6; }
+.sub { font-weight: 400; font-size: 16px; color: var(--ink-2); margin-left: 8px; }
+.feat-links { display: flex; gap: 24px; margin-bottom: 0 !important; }
+
+/* Dated lists */
+.list { list-style: none; margin: 0; padding: 0; }
+.dated { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 32px; line-height: 1.6; }
+.dated + .dated { margin-top: 26px; }
+.when { color: var(--ink-2); }
+.pub-title { color: var(--ink); text-decoration: none; font-weight: 700; }
+.pub-title:hover { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 1320px) {
+  .role { font-size: 16px; }
+  .panel { padding: 96px 40px 40px; }
+  .panel h1 { font-size: 30px; }
+  .content { padding: 96px 56px 96px 96px; }
+}
+@media (max-width: 1180px) {
+  .feat { grid-template-columns: 1fr; gap: 18px; }
+  .feat .fig { max-width: 560px; }
+}
+@media (max-width: 820px) {
+  .home { grid-template-columns: minmax(0, 1fr); }
+  .panel { position: static; height: auto; padding: 56px 24px 32px; overflow: visible; }
+  .panel-nav { display: none; }
+  .panel-foot { margin-top: 32px; }
+  .content { padding: 48px 24px 72px; }
+  .bio { font-size: 18px; margin-bottom: 64px; }
+  .dated { grid-template-columns: 1fr; gap: 2px; }
+}
+.photo { width: 140px; height: 140px; object-fit: cover; border-radius: 50%; margin-bottom: 28px; }

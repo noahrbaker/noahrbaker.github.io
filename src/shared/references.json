@@ -1,0 +1,530 @@
+{
+  "angrist1996": {
+    "authors": "Angrist JD, Imbens GW, Rubin DB",
+    "year": 1996,
+    "title": "Identification of causal effects using instrumental variables",
+    "venue": "Journal of the American Statistical Association",
+    "details": "91(434):444-455",
+    "doi": "10.1080/01621459.1996.10476902"
+  },
+  "austin2015": {
+    "authors": "Austin PC, Stuart EA",
+    "year": 2015,
+    "title": "Moving towards best practice when using inverse probability of treatment weighting (IPTW) using the propensity score to estimate causal treatment effects in observational studies",
+    "venue": "Statistics in Medicine",
+    "details": "34(28):3661-3679",
+    "doi": "10.1002/sim.6607"
+  },
+  "banack2014": {
+    "authors": "Banack HR, Kaufman JS",
+    "year": 2014,
+    "title": "The obesity paradox: understanding the effect of obesity on mortality among individuals with cardiovascular disease",
+    "venue": "Preventive Medicine",
+    "details": "62:96-102",
+    "doi": "10.1016/j.ypmed.2014.02.003"
+  },
+  "bang2005": {
+    "authors": "Bang H, Robins JM",
+    "year": 2005,
+    "title": "Doubly robust estimation in missing data and causal inference models",
+    "venue": "Biometrics",
+    "details": "61(4):962-973",
+    "doi": "10.1111/j.1541-0420.2005.00377.x"
+  },
+  "bareinboim2014": {
+    "authors": "Bareinboim E, Tian J, Pearl J",
+    "year": 2014,
+    "title": "Recovering from selection bias in causal and statistical inference",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "details": "28(1)",
+    "doi": "10.1609/aaai.v28i1.9074"
+  },
+  "berkson1946": {
+    "authors": "Berkson J",
+    "year": 1946,
+    "title": "Limitations of the application of fourfold table analysis to hospital data",
+    "venue": "Biometrics Bulletin",
+    "details": "2(3):47-53",
+    "doi": "10.2307/3002000"
+  },
+  "brookhart2006": {
+    "authors": "Brookhart MA, Schneeweiss S, Rothman KJ, Glynn RJ, Avorn J, Stürmer T",
+    "year": 2006,
+    "title": "Variable selection for propensity score models",
+    "venue": "American Journal of Epidemiology",
+    "details": "163(12):1149-1156",
+    "doi": "10.1093/aje/kwj149"
+  },
+  "cinelli2022": {
+    "authors": "Cinelli C, Forney A, Pearl J",
+    "year": 2024,
+    "title": "A crash course in good and bad controls",
+    "venue": "Sociological Methods & Research",
+    "details": "53(3):1071-1104",
+    "doi": "10.1177/00491241221099552"
+  },
+  "cole2002": {
+    "authors": "Cole SR, Hernán MA",
+    "year": 2002,
+    "title": "Fallibility in estimating direct effects",
+    "venue": "International Journal of Epidemiology",
+    "details": "31(1):163-165",
+    "doi": "10.1093/ije/31.1.163"
+  },
+  "cole2008": {
+    "authors": "Cole SR, Hernán MA",
+    "year": 2008,
+    "title": "Constructing inverse probability weights for marginal structural models",
+    "venue": "American Journal of Epidemiology",
+    "details": "168(6):656-664",
+    "doi": "10.1093/aje/kwn164"
+  },
+  "cole2010": {
+    "authors": "Cole SR, Platt RW, Schisterman EF, Chu H, Westreich D, Richardson D, Poole C",
+    "year": 2010,
+    "title": "Illustrating bias due to conditioning on a collider",
+    "venue": "International Journal of Epidemiology",
+    "details": "39(2):417-420",
+    "doi": "10.1093/ije/dyp334"
+  },
+  "daniel2012": {
+    "authors": "Daniel RM, Kenward MG, Cousens SN, De Stavola BL",
+    "year": 2012,
+    "title": "Using causal diagrams to guide analysis in missing data problems",
+    "venue": "Statistical Methods in Medical Research",
+    "details": "21(3):243-256",
+    "doi": "10.1177/0962280210394469"
+  },
+  "dawid2010": {
+    "authors": "Dawid AP, Didelez V",
+    "year": 2010,
+    "title": "Identifying the consequences of dynamic treatment strategies: a decision-theoretic overview",
+    "venue": "Statistics Surveys",
+    "details": "4:184-231",
+    "doi": "10.1214/10-SS081"
+  },
+  "didelez2010": {
+    "authors": "Didelez V, Kreiner S, Keiding N",
+    "year": 2010,
+    "title": "Graphical models for inference under outcome-dependent sampling",
+    "venue": "Statistical Science",
+    "details": "25(3):368-387",
+    "doi": "10.1214/10-STS340"
+  },
+  "ding2015": {
+    "authors": "Ding P, Miratrix LW",
+    "year": 2015,
+    "title": "To adjust or not to adjust? Sensitivity analysis of M-bias and butterfly-bias",
+    "venue": "Journal of Causal Inference",
+    "details": "3(1):41-57",
+    "doi": "10.1515/jci-2013-0021"
+  },
+  "ding2016": {
+    "authors": "Ding P, VanderWeele TJ",
+    "year": 2016,
+    "title": "Sensitivity analysis without assumptions",
+    "venue": "Epidemiology",
+    "details": "27(3):368-377",
+    "doi": "10.1097/EDE.0000000000000457"
+  },
+  "elwert2014": {
+    "authors": "Elwert F, Winship C",
+    "year": 2014,
+    "title": "Endogenous selection bias: the problem of conditioning on a collider variable",
+    "venue": "Annual Review of Sociology",
+    "details": "40:31-53",
+    "doi": "10.1146/annurev-soc-071913-043455"
+  },
+  "greenland1980": {
+    "authors": "Greenland S",
+    "year": 1980,
+    "title": "The effect of misclassification in the presence of covariates",
+    "venue": "American Journal of Epidemiology",
+    "details": "112(4):564-569",
+    "doi": "10.1093/oxfordjournals.aje.a113025"
+  },
+  "greenland1999collapse": {
+    "authors": "Greenland S, Pearl J, Robins JM",
+    "year": 1999,
+    "title": "Confounding and collapsibility in causal inference",
+    "venue": "Statistical Science",
+    "details": "14(1):29-46",
+    "doi": "10.1214/ss/1009211805"
+  },
+  "greenland1999dag": {
+    "authors": "Greenland S, Pearl J, Robins JM",
+    "year": 1999,
+    "title": "Causal diagrams for epidemiologic research",
+    "venue": "Epidemiology",
+    "details": "10(1):37-48",
+    "doi": "10.1097/00001648-199901000-00008"
+  },
+  "greenland2003": {
+    "authors": "Greenland S",
+    "year": 2003,
+    "title": "Quantifying biases in causal models: classical confounding vs collider-stratification bias",
+    "venue": "Epidemiology",
+    "details": "14(3):300-306",
+    "doi": "10.1097/01.EDE.0000042804.12056.6C"
+  },
+  "hahn1998": {
+    "authors": "Hahn J",
+    "year": 1998,
+    "title": "On the role of the propensity score in efficient semiparametric estimation of average treatment effects",
+    "venue": "Econometrica",
+    "details": "66(2):315-331",
+    "doi": "10.2307/2998560"
+  },
+  "henckel2022": {
+    "authors": "Henckel L, Perković E, Maathuis MH",
+    "year": 2022,
+    "title": "Graphical criteria for efficient total effect estimation via adjustment in causal linear models",
+    "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+    "details": "84(2):579-599",
+    "doi": "10.1111/rssb.12451"
+  },
+  "hernan2004": {
+    "authors": "Hernán MA, Hernández-Díaz S, Robins JM",
+    "year": 2004,
+    "title": "A structural approach to selection bias",
+    "venue": "Epidemiology",
+    "details": "15(5):615-625",
+    "doi": "10.1097/01.ede.0000135174.63482.43"
+  },
+  "hernan2006iv": {
+    "authors": "Hernán MA, Robins JM",
+    "year": 2006,
+    "title": "Instruments for causal inference: an epidemiologist's dream?",
+    "venue": "Epidemiology",
+    "details": "17(4):360-372",
+    "doi": "10.1097/01.ede.0000222409.00878.37"
+  },
+  "hernan2009measurement": {
+    "authors": "Hernán MA, Cole SR",
+    "year": 2009,
+    "title": "Invited commentary: causal diagrams and measurement bias",
+    "venue": "American Journal of Epidemiology",
+    "details": "170(8):959-962",
+    "doi": "10.1093/aje/kwp293"
+  },
+  "hernan2011simpson": {
+    "authors": "Hernán MA, Clayton D, Keiding N",
+    "year": 2011,
+    "title": "The Simpson's paradox unraveled",
+    "venue": "International Journal of Epidemiology",
+    "details": "40(3):780-785",
+    "doi": "10.1093/ije/dyr041"
+  },
+  "hernan2020": {
+    "authors": "Hernán MA, Robins JM",
+    "year": 2020,
+    "title": "Causal Inference: What If",
+    "venue": "Chapman & Hall/CRC",
+    "details": "Boca Raton",
+    "url": "https://miguelhernan.org/whatifbook"
+  },
+  "hernandezdiaz2006": {
+    "authors": "Hernández-Díaz S, Schisterman EF, Hernán MA",
+    "year": 2006,
+    "title": "The birth weight “paradox” uncovered?",
+    "venue": "American Journal of Epidemiology",
+    "details": "164(11):1115-1120",
+    "doi": "10.1093/aje/kwj275"
+  },
+  "kang2007": {
+    "authors": "Kang JDY, Schafer JL",
+    "year": 2007,
+    "title": "Demystifying double robustness: a comparison of alternative strategies for estimating a population mean from incomplete data",
+    "venue": "Statistical Science",
+    "details": "22(4):523-539",
+    "doi": "10.1214/07-STS227"
+  },
+  "knol2012": {
+    "authors": "Knol MJ, VanderWeele TJ",
+    "year": 2012,
+    "title": "Recommendations for presenting analyses of effect modification and interaction",
+    "venue": "International Journal of Epidemiology",
+    "details": "41(2):514-520",
+    "doi": "10.1093/ije/dyr218"
+  },
+  "lauritzen1990": {
+    "authors": "Lauritzen SL, Dawid AP, Larsen BN, Leimer HG",
+    "year": 1990,
+    "title": "Independence properties of directed Markov fields",
+    "venue": "Networks",
+    "details": "20(5):491-505",
+    "doi": "10.1002/net.3230200503"
+  },
+  "liu2012": {
+    "authors": "Liu W, Brookhart MA, Schneeweiss S, Mi X, Setoguchi S",
+    "year": 2012,
+    "title": "Implications of M bias in epidemiologic studies: a simulation study",
+    "venue": "American Journal of Epidemiology",
+    "details": "176(10):938-948",
+    "doi": "10.1093/aje/kws165"
+  },
+  "lu2022": {
+    "authors": "Lu H, Cole SR, Howe CJ, Westreich D",
+    "year": 2022,
+    "title": "Toward a clearer definition of selection bias when estimating causal effects",
+    "venue": "Epidemiology",
+    "details": "33(5):699-706",
+    "doi": "10.1097/EDE.0000000000001516"
+  },
+  "luedtke2017": {
+    "authors": "Luedtke AR, Sofrygin O, van der Laan MJ, Carone M",
+    "year": 2017,
+    "title": "Sequential double robustness in right-censored longitudinal models",
+    "venue": "arXiv",
+    "details": "1705.02459",
+    "url": "https://arxiv.org/abs/1705.02459"
+  },
+  "lunceford2004": {
+    "authors": "Lunceford JK, Davidian M",
+    "year": 2004,
+    "title": "Stratification and weighting via the propensity score in estimation of causal treatment effects: a comparative study",
+    "venue": "Statistics in Medicine",
+    "details": "23(19):2937-2960",
+    "doi": "10.1002/sim.1903"
+  },
+  "mohan2013": {
+    "authors": "Mohan K, Pearl J, Tian J",
+    "year": 2013,
+    "title": "Graphical models for inference with missing data",
+    "venue": "Advances in Neural Information Processing Systems",
+    "details": "26",
+    "url": "https://papers.nips.cc/paper_files/paper/2013/hash/0ff8033cf9437c213ee13937b1c4c455-Abstract.html"
+  },
+  "morris2019": {
+    "authors": "Morris TP, White IR, Crowther MJ",
+    "year": 2019,
+    "title": "Using simulation studies to evaluate statistical methods",
+    "venue": "Statistics in Medicine",
+    "details": "38(11):2074-2102",
+    "doi": "10.1002/sim.8086"
+  },
+  "myers2011": {
+    "authors": "Myers JA, Rassen JA, Gagne JJ, Huybrechts KF, Schneeweiss S, Rothman KJ, Joffe MM, Glynn RJ",
+    "year": 2011,
+    "title": "Effects of adjusting for instrumental variables on bias and precision of effect estimates",
+    "venue": "American Journal of Epidemiology",
+    "details": "174(11):1213-1222",
+    "doi": "10.1093/aje/kwr364"
+  },
+  "pearl1995": {
+    "authors": "Pearl J, Robins JM",
+    "year": 1995,
+    "title": "Probabilistic evaluation of sequential plans from causal models with hidden variables",
+    "venue": "Proceedings of the 11th Conference on Uncertainty in Artificial Intelligence",
+    "details": "444-453",
+    "url": "https://arxiv.org/abs/1302.4977"
+  },
+  "pearl2001": {
+    "authors": "Pearl J",
+    "year": 2001,
+    "title": "Direct and indirect effects",
+    "venue": "Proceedings of the Seventeenth Conference on Uncertainty in Artificial Intelligence",
+    "details": "411-420",
+    "url": "https://arxiv.org/abs/1301.2300"
+  },
+  "pearl2009": {
+    "authors": "Pearl J",
+    "year": 2009,
+    "title": "Causality: Models, Reasoning, and Inference (2nd ed.)",
+    "venue": "Cambridge University Press",
+    "details": "",
+    "doi": "10.1017/CBO9780511803161"
+  },
+  "pearl2010amp": {
+    "authors": "Pearl J",
+    "year": 2010,
+    "title": "On a class of bias-amplifying variables that endanger effect estimates",
+    "venue": "Proceedings of the 26th Conference on Uncertainty in Artificial Intelligence (UAI 2010)",
+    "details": "pp. 417-424",
+    "url": "https://ftp.cs.ucla.edu/pub/stat_ser/r356.pdf"
+  },
+  "pearl2013linear": {
+    "authors": "Pearl J",
+    "year": 2013,
+    "title": "Linear models: a useful “microscope” for causal analysis",
+    "venue": "Journal of Causal Inference",
+    "details": "1(1):155-170",
+    "doi": "10.1515/jci-2013-0003"
+  },
+  "perkovic2018": {
+    "authors": "Perković E, Textor J, Kalisch M, Maathuis MH",
+    "year": 2018,
+    "title": "Complete graphical characterization and construction of adjustment sets in Markov equivalence classes of ancestral graphs",
+    "venue": "Journal of Machine Learning Research",
+    "details": "18(220):1-62",
+    "url": "https://jmlr.org/papers/v18/16-319.html"
+  },
+  "petersen2012": {
+    "authors": "Petersen ML, Porter KE, Gruber S, Wang Y, van der Laan MJ",
+    "year": 2012,
+    "title": "Diagnosing and responding to violations in the positivity assumption",
+    "venue": "Statistical Methods in Medical Research",
+    "details": "21(1):31-54",
+    "doi": "10.1177/0962280210386207"
+  },
+  "robins1986": {
+    "authors": "Robins J",
+    "year": 1986,
+    "title": "A new approach to causal inference in mortality studies with a sustained exposure period: application to control of the healthy worker survivor effect",
+    "venue": "Mathematical Modelling",
+    "details": "7(9-12):1393-1512",
+    "doi": "10.1016/0270-0255(86)90088-6"
+  },
+  "robins1992": {
+    "authors": "Robins JM, Greenland S",
+    "year": 1992,
+    "title": "Identifiability and exchangeability for direct and indirect effects",
+    "venue": "Epidemiology",
+    "details": "3(2):143-155",
+    "doi": "10.1097/00001648-199203000-00013"
+  },
+  "robins1994": {
+    "authors": "Robins JM, Rotnitzky A, Zhao LP",
+    "year": 1994,
+    "title": "Estimation of regression coefficients when some regressors are not always observed",
+    "venue": "Journal of the American Statistical Association",
+    "details": "89(427):846-866",
+    "doi": "10.1080/01621459.1994.10476818"
+  },
+  "robins2000": {
+    "authors": "Robins JM, Hernán MA, Brumback B",
+    "year": 2000,
+    "title": "Marginal structural models and causal inference in epidemiology",
+    "venue": "Epidemiology",
+    "details": "11(5):550-560",
+    "doi": "10.1097/00001648-200009000-00011"
+  },
+  "rosenbaum1983": {
+    "authors": "Rosenbaum PR, Rubin DB",
+    "year": 1983,
+    "title": "The central role of the propensity score in observational studies for causal effects",
+    "venue": "Biometrika",
+    "details": "70(1):41-55",
+    "doi": "10.1093/biomet/70.1.41"
+  },
+  "rotnitzky2020": {
+    "authors": "Rotnitzky A, Smucler E",
+    "year": 2020,
+    "title": "Efficient adjustment sets for population average causal treatment effect estimation in graphical models",
+    "venue": "Journal of Machine Learning Research",
+    "details": "21(188):1-86",
+    "url": "https://jmlr.org/papers/v21/19-1026.html"
+  },
+  "rubin1976": {
+    "authors": "Rubin DB",
+    "year": 1976,
+    "title": "Inference and missing data",
+    "venue": "Biometrika",
+    "details": "63(3):581-592",
+    "doi": "10.1093/biomet/63.3.581"
+  },
+  "schisterman2009": {
+    "authors": "Schisterman EF, Cole SR, Platt RW",
+    "year": 2009,
+    "title": "Overadjustment bias and unnecessary adjustment in epidemiologic studies",
+    "venue": "Epidemiology",
+    "details": "20(4):488-495",
+    "doi": "10.1097/EDE.0b013e3181a819a1"
+  },
+  "seaman2013": {
+    "authors": "Seaman SR, White IR",
+    "year": 2013,
+    "title": "Review of inverse probability weighting for dealing with missing data",
+    "venue": "Statistical Methods in Medical Research",
+    "details": "22(3):278-295",
+    "doi": "10.1177/0962280210395740"
+  },
+  "shpitser2010": {
+    "authors": "Shpitser I, VanderWeele TJ, Robins JM",
+    "year": 2010,
+    "title": "On the validity of covariate adjustment for estimating causal effects",
+    "venue": "Proceedings of the 26th Conference on Uncertainty in Artificial Intelligence (UAI 2010)",
+    "details": "pp. 527-536",
+    "url": "https://arxiv.org/abs/1203.3515"
+  },
+  "snowden2011": {
+    "authors": "Snowden JM, Rose S, Mortimer KM",
+    "year": 2011,
+    "title": "Implementation of G-computation on a simulated data set: demonstration of a causal inference technique",
+    "venue": "American Journal of Epidemiology",
+    "details": "173(7):731-738",
+    "doi": "10.1093/aje/kwq472"
+  },
+  "textor2016": {
+    "authors": "Textor J, van der Zander B, Gilthorpe MS, Liśkiewicz M, Ellison GTH",
+    "year": 2016,
+    "title": "Robust causal inference using directed acyclic graphs: the R package 'dagitty'",
+    "venue": "International Journal of Epidemiology",
+    "details": "45(6):1887-1894",
+    "doi": "10.1093/ije/dyw341"
+  },
+  "vanderlaan2012": {
+    "authors": "van der Laan MJ, Gruber S",
+    "year": 2012,
+    "title": "Targeted minimum loss based estimation of causal effects of multiple time point interventions",
+    "venue": "The International Journal of Biostatistics",
+    "details": "8(1)",
+    "doi": "10.1515/1557-4679.1370"
+  },
+  "vanderweele2014decomp": {
+    "authors": "VanderWeele TJ, Vansteelandt S, Robins JM",
+    "year": 2014,
+    "title": "Effect decomposition in the presence of an exposure-induced mediator-outcome confounder",
+    "venue": "Epidemiology",
+    "details": "25(2):300-306",
+    "doi": "10.1097/EDE.0000000000000034"
+  },
+  "vanderweele2014interaction": {
+    "authors": "VanderWeele TJ, Knol MJ",
+    "year": 2014,
+    "title": "A tutorial on interaction",
+    "venue": "Epidemiologic Methods",
+    "details": "3(1):33-72",
+    "doi": "10.1515/em-2013-0005"
+  },
+  "vanderweele2017": {
+    "authors": "VanderWeele TJ, Ding P",
+    "year": 2017,
+    "title": "Sensitivity analysis in observational research: introducing the E-value",
+    "venue": "Annals of Internal Medicine",
+    "details": "167(4):268-274",
+    "doi": "10.7326/M16-2607"
+  },
+  "vanderweele2019": {
+    "authors": "VanderWeele TJ",
+    "year": 2019,
+    "title": "Principles of confounder selection",
+    "venue": "European Journal of Epidemiology",
+    "details": "34(3):211-219",
+    "doi": "10.1007/s10654-019-00494-6"
+  },
+  "westreich2010": {
+    "authors": "Westreich D, Cole SR",
+    "year": 2010,
+    "title": "Invited commentary: positivity in practice",
+    "venue": "American Journal of Epidemiology",
+    "details": "171(6):674-677",
+    "doi": "10.1093/aje/kwp436"
+  },
+  "westreich2012": {
+    "authors": "Westreich D",
+    "year": 2012,
+    "title": "Berkson's bias, selection bias, and missing data",
+    "venue": "Epidemiology",
+    "details": "23(1):159-164",
+    "doi": "10.1097/EDE.0b013e31823b6296"
+  },
+  "westreich2013": {
+    "authors": "Westreich D, Greenland S",
+    "year": 2013,
+    "title": "The Table 2 fallacy: presenting and interpreting confounder and modifier coefficients",
+    "venue": "American Journal of Epidemiology",
+    "details": "177(4):292-298",
+    "doi": "10.1093/aje/kws412"
+  }
+}

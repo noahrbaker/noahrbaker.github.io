@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+__pycache__
+*.pyc
+
+# Local only: design mock-ups (with the full-size original photo) and test screenshots
+design-variants/
+out/
+.vite/
+coverage/
+*.log
+.env*
